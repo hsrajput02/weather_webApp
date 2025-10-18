@@ -1,0 +1,134 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    border: none;
+    outline: none;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #00090c;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+
+.container {
+    background: #ffffff;
+    height: min-content;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    width: 350px;
+}
+
+.heading h1{
+    text-align: center;
+    margin-bottom: 20px;
+    color: rgb(0, 0, 0);
+}
+.search-box {
+    border: 0px solid rgba(173, 224, 207, 0.481);
+    padding: 5px;
+    border-radius: 8px;
+    background-color: rgb(214, 231, 225);
+    width: 100%;
+    height: min-content;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.search-box input {
+    width: 80%;
+    height: 40px;
+    padding: 0 15px;
+    font-size: 18px;
+    font-weight: bold;
+    text-transform: capitalize;
+    color: black;
+    background-color: rgb(173, 224, 207);
+    border: 2px solid rgb(152, 174, 167);
+    border-radius: 8px;
+}
+
+.search-box button {
+    width: 19%;
+    height: 40px;
+    background-color: rgb(173, 224, 207);
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+    border: 2px solid rgb(152, 174, 167);
+    border-radius: 8px;
+    cursor: pointer;
+    text-align: center;
+    transition: background-color 0.3s ease;
+}
+
+.search-box button:hover {
+    background-color: rgb(126, 202, 188);
+}
+
+.weather-body {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-block: 20px;
+
+
+}
+
+.weather-body .weather-img {
+    width: 100px;
+    height: 100px;
+}
+
+.weather-box {
+    text-align: center;
+}
+
+.weather-box .temperature {
+    font-size: 20px;
+    font-weight: 600;
+    color: rgb(0, 0, 0);
+}
+
+.weather-box .description {
+    font-size: 16px;
+    font-weight: 600;
+    color: rgb(0, 0, 0);
+}
+
+.weather-details {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+}
+.weather-details .humidity,.wind{
+    display: flex;
+    align-items: center;
+}
+.weather-details i{
+    font-size: 24px;
+    color: rgb(0, 0, 0);
+    margin-right: 8px;
+}
+.weather-details .text{
+    font-size: 14px;
+    font-weight: 500;
+    color: rgb(0, 0, 0);
+}
+.weather-details .text span{
+    font-size: 16px;
+    font-weight: 700;
+    color: rgb(0, 0, 0);
+    margin-left: 4px;
+}

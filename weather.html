@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather</title>
+    <link rel="stylesheet" href="weather.css">
+    <script src="https://kit.fontawesome.com/ea1ab478ad.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div class="container">
+        <div class="heading"><h1>Weather Forecast</h1></div>
+        <div class="header">
+            <div class="search-box">
+                <input type="text" class="input-box" placeholder="Enter city name">
+                <button class="search-btn"><i class="fas fa-search" id="search-btn"></i></button>
+            </div>
+        </div>
+        <div class="weather-body">
+            <img src="cloud1.png" alt="" class="weather-img">
+            <div class="weather-box">
+                <p class="temperature">0°C</p>
+
+                <p class="description">Light rain</p>
+            </div>
+
+            <div class="weather-details">
+                <div class="humidity">
+                    <i class="fas fa-tint"></i>
+                    <div class="text">
+                        <span class="humidity-value" id="humidity">0%</span>
+                        <p>Humidity</p>
+                    </div>
+                </div>
+
+
+                <div class="wind" >
+                    <i class="fas fa-wind"></i>
+                    <div class="text">
+                        <span class="humidity-value" id="wind-speed">0 kmph</span>
+                        <p>Wind Speed</p>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+    <script src="weather.js"></script>
+</body>
+
+</html>
